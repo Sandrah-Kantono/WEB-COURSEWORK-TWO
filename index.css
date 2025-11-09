@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.box-1 {
+    background-color: blanchedalmond;
+    border: 1px black solid;
+    margin-bottom:20px ;
+    padding: 15px;
+    width: 700px;
+    line-height: 2;
+}
+.box-2 {
+    background-color: blanchedalmond;
+    border: 1px black solid;
+    margin-bottom: 15px;
+    padding:  15px;
+    width: 700px;
+}
+.box-3 {
+    background-color: blanchedalmond;
+    border:  1px black solid;
+    padding: 15px;
+    width: 700px;
+    display: grid;
+}
+.hobbies {
+    background-color: blanchedalmond;
+    text-align: left;
+    border: 1px black solid;
+    margin-bottom: 20px;
+    padding: 15px;
+    width: 700px;
+    display: grid;  
+}
+h2 {
+    text-align: center;
+    color: black;
+}
+.sandra {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+img {
+    width: 150px;
+    height: 120PX;
+    border-radius: 50%;
+}
+.kants {
+    text-align: right;
+}
+body {
+    color: brown;
+    line-height: 1.6;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.akiteng {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.akiteng p {
+    border: 1px black solid;
+    padding: 10px;
+}
+.box-3 {
+    width: 700px;
+    text-align: justify;
+    background-color: blanchedalmond;
+}
+/*responsive tweaks*/
+@media (max-width:600px){
+    nav ul{flex-direction: column;
+        gap: 10px;
+    }
+
